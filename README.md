@@ -12,6 +12,8 @@
 
 Oferecer uma visão executiva e interativa para apoiar a tomada de decisão em **inteligência comercial**, **rentabilidade** e **eficiência logística** no varejo. O painel consolida 12 anos de histórico (2010–2021, 100.000 transações) em uma aplicação web leve, responsiva e de arquivo único, permitindo navegar da visão estratégica consolidada até o detalhamento analítico por categoria, produto e localidade.
 
+Este painel é a **versão web interativa** — acessível diretamente pelo navegador, sem depender do Power BI Desktop — do mesmo estudo de caso de vendas e logística desenvolvido em Power BI. A versão em Power BI pode ser consultada no repositório [presotto1/power-bi-vendas-pbip](https://github.com/presotto1/power-bi-vendas-pbip).
+
 ---
 
 ## 🗄️ Arquitetura de Dados (Star Schema)
@@ -51,7 +53,7 @@ A modelagem analítica segue o padrão **Star Schema (Esquema Estrela)**, conect
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Modelagem & ETL:** Star Schema, Python (`pandas` e `openpyxl`) para limpeza, tratamento de inconsistências, joins e pré-agregação dos dados.
+- **Modelagem & ETL (etapa prévia):** Star Schema e Python (`pandas` e `openpyxl`), utilizados na etapa prévia de ETL (limpeza, tratamento de inconsistências, joins e pré-agregação dos dados) e na geração do arquivo estático `index.html` publicado neste repositório.
 - **Front-end:** HTML5, CSS3 (tema escuro responsivo com CSS Grid) e JavaScript interativo (gráficos SVG nativos sem dependências externas).
 - **Publicação:** GitHub Pages (`index.html` autocontido, pronto para execução estática).
 
@@ -60,10 +62,6 @@ A modelagem analítica segue o padrão **Star Schema (Esquema Estrela)**, conect
 ## 📁 Estrutura Principal
 
 ```text
-├── index.html             # Versão publicada na raiz do GitHub Pages
-├── dashboard.html         # Versão principal do dashboard
-├── dashboard_backup.html  # Cópia de segurança anterior à atualização do rodapé
-├── template.html          # Template HTML/CSS/JS utilizado na geração
-├── gerar_dashboard.py     # Script de ETL e geração do arquivo HTML
-└── README.md              # Documentação do projeto
+├── index.html  # Dashboard executivo autocontido publicado no GitHub Pages
+└── README.md   # Documentação do projeto
 ```
